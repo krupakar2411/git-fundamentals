@@ -1,0 +1,54 @@
+VERIFY INSTALLATION:
+
+* git --version
+
+-----------------------------------------------------------------
+
+Configuring Git:
+
+* git config --global user.name "krupakar2411"
+* git config --global user.email "krupakar2411@gmail.com"
+
+----------------------------------------------------------------
+
+Verify Configuration:
+
+* git config --list
+
+```````````````````````````````````````````````````````````````````````````````````````````````
+
+BASIC GIT COMMANDS:
+
+Initialize Repository:
+
+* git init --initial-branch=main
+
+-----------------------------------------------
+
+Check Repository Status:
+
+* git status
+
+----------------------------------
+
+Add Files to Staging Area:
+
+* git add .
+
+------------------------------------
+
+Commit Changes:
+
+* git commit -m "Description"
+
+---------------------------------
+
+Add Remote Repository:
+
+* git remote add origin <url>
+
+-----------------------------------------
+
+Push Code to GitHub:
+
+* git push -u origin main
